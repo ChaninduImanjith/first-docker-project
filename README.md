@@ -10,4 +10,4 @@ This is a simple Python application containerized using Docker.
 
 ### Build Docker Image
 ```bash
-docker build -t first-docker-app .
+docker build -t chaninduimanjith/my-first-docker-image:latest .
